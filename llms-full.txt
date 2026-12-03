@@ -2,7 +2,7 @@
 
 > Zenth is an independent quality assurance and data operations team for robot learning data, based in Istanbul, Türkiye. It audits, labels, collects and corrects robot demonstration data (teleoperation episodes, handheld gripper data and egocentric video) against each customer's spec, for robot labs, humanoid robot companies and robot data vendors in Europe and the US.
 
-Source: https://zenthlabs.io/zenth-preview/. Every statement here is also on the site.
+Source: https://gog5252.github.io/zenth-preview/. Every statement here is also on the site.
 
 ## Summary
 
@@ -24,7 +24,7 @@ WHAT GOES WRONG MOST OFTEN:
 
 ### S1 · Zenth Audit
 
-URL: https://zenthlabs.io/zenth-preview/services/audit
+URL: https://gog5252.github.io/zenth-preview/services/audit
 
 **Know which hours are worth training on.** An independent check of your robot data against your spec. Every episode accepted or rejected, with the rule and the timestamp, in 48 hours.
 
@@ -62,7 +62,7 @@ A typical first engagement: A free audit of up to 50 episodes. Then a full batch
 
 ### S2 · Zenth Label
 
-URL: https://zenthlabs.io/zenth-preview/services/label
+URL: https://gog5252.github.io/zenth-preview/services/label
 
 **Labels your policy can learn from.** A trained labeling team inside your tool and your schema: steps, atomic skills, boxes, failure and recovery. Paid per accepted hour.
 
@@ -99,7 +99,7 @@ A typical first engagement: A test batch scored by your QA. Then a two-week pilo
 
 ### S3 · Zenth Collect
 
-URL: https://zenthlabs.io/zenth-preview/services/collect
+URL: https://gog5252.github.io/zenth-preview/services/collect
 
 **A capture team in Istanbul, on your protocol.** Ship us your rigs. We recruit and train operators, run the shifts and check every session before it reaches you.
 
@@ -135,7 +135,7 @@ A typical first engagement: A pilot batch with a small team on your rigs, paid p
 
 ### S4 · Zenth Correct (pilot program)
 
-URL: https://zenthlabs.io/zenth-preview/services/correct
+URL: https://gog5252.github.io/zenth-preview/services/correct
 
 **Fix the step where your policy fails.** When your robot stalls in the real world, our operator takes over at the failure, completes the task and records the correction as training data.
 
@@ -220,7 +220,7 @@ Every reviewer is measured on agreement with gold labels, and the rank decides w
 
 One row per episode: accepted or rejected, the rule, the timestamp and a note your team can act on. Plus a score per source, so you can see which vendor, operator or site is costing you.
 
-Columns: EPISODE, SOURCE, LENGTH, RESULT, RULE, AT, NOTE. Sample: https://zenthlabs.io/zenth-preview/zenth-sheet-format.csv (illustrative data).
+Columns: EPISODE, SOURCE, LENGTH, RESULT, RULE, AT, NOTE. Sample: https://gog5252.github.io/zenth-preview/zenth-sheet-format.csv (illustrative data).
 
 ## Pricing
 
@@ -326,7 +326,7 @@ Zenith is the point straight overhead, the highest a thing can reach. The nth is
 
 ## Contact
 
-Email hello@zenthlabs.io, or use the form at https://zenthlabs.io/zenth-preview/audit. Tell us what you collect. We reply within 1 working day with an NDA and a secure upload link. The first audit is free.
+Email hello@zenthlabs.io, or use the form at https://gog5252.github.io/zenth-preview/audit. Tell us what you collect. We reply within 1 working day with an NDA and a secure upload link. The first audit is free.
 Address: Teknopark İstanbul CUBE, Istanbul, Türkiye.
 
 Honesty notes: Zenth publishes no client logos, testimonials or result numbers until they are verified and permitted. Visuals on the site are labeled as simulations or illustrations.
