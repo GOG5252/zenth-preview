@@ -1,0 +1,26 @@
+# Sample format with illustrative data. Real sheets use your episode IDs and your spec.
+episode,source,length_s,result,rule,at,note
+EP-000401,VENDOR A,12.8,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.
+EP-000402,VENDOR B,14.2,REJECTED,C03 · E-SYNC,00:06.4,Camera lags joints by 2 frames from 00:06.4. Re-sync and resubmit.
+EP-000403,IN-HOUSE,11.6,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.
+EP-000404,VENDOR A,13.1,ACCEPTED,ALL 12 PASS,,Passed all 12 checks. Slip and recovery labeled.
+EP-000405,VENDOR B,12.1,REJECTED,C01 · E-TASK,00:12.1,Part not seated in fixture at end. Re-record the place step.
+EP-000406,VENDOR A,15.4,REJECTED,C05 · E-IDLE,00:00.0,3.4 s idle before first motion. Trim the start or re-record.
+EP-000407,IN-HOUSE,10.9,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.
+EP-000408,VENDOR B,13.7,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.
+EP-000409,VENDOR A,12.2,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.
+EP-000410,VENDOR B,16.4,REJECTED,C07 · E-HAND,00:02.7,Hands out of frame for 31% of manipulation. Re-aim the head camera and re-record.
+EP-000411,IN-HOUSE,14.8,REJECTED,C06 · E-STEP,00:09.6,Place boundary 9 frames late. Move it to 00:09.3.
+EP-000412,VENDOR A,11.3,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.
+EP-000413,VENDOR B,12.6,ACCEPTED,ALL 12 PASS,,Passed all 12 checks. Slip and recovery labeled.
+EP-000414,IN-HOUSE,13.4,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.
+EP-000415,VENDOR A,9.6,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.
+EP-000416,VENDOR B,14.9,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.
+EP-000417,IN-HOUSE,14.2,ACCEPTED,ALL 12 PASS,,"Passed after C03 fix. Steps, slip and recovery labeled."
+EP-000418,VENDOR A,12.9,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.
+EP-000419,VENDOR B,11.8,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.
+EP-000420,IN-HOUSE,10.4,ACCEPTED,ALL 12 PASS,,Passed all 12 checks. Slip and recovery labeled.
+EP-000421,VENDOR A,13.6,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.
+EP-000422,VENDOR B,15.1,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.
+EP-000423,IN-HOUSE,12.3,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.
+EP-000424,VENDOR A,14.0,ACCEPTED,ALL 12 PASS,,Passed all 12 checks.

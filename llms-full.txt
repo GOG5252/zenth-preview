@@ -1,0 +1,332 @@
+# Zenth
+
+> Zenth is an independent quality assurance and data operations team for robot learning data, based in Istanbul, Türkiye. It audits, labels, collects and corrects robot demonstration data (teleoperation episodes, handheld gripper data and egocentric video) against each customer's spec, for robot labs, humanoid robot companies and robot data vendors in Europe and the US.
+
+Source: https://zenthlabs.io/zenth-preview/. Every statement here is also on the site.
+
+## Summary
+
+Every episode, accepted or *explained*. Zenth is the quality layer for robot learning data. We audit, label, collect and correct demonstrations against your spec. Start with a free audit. After that, you pay for accepted work.
+
+### Robots learn by copying. They copy the mistakes too.
+
+A policy trained on an episode with a dropped frame, a missed grasp or a wrong label learns those as well. At thousands of hours a week, no one on your team can watch every episode.
+So bad hours slip into training. You find them weeks later, in a model that fails at the one step that mattered.
+
+WHAT GOES WRONG MOST OFTEN:
+- E-SYNC: Camera and joints out of step
+- E-TASK: Task marked done, but not done
+- E-STEP: Step boundaries in the wrong place
+- E-HAND: Hands out of frame
+
+## Services
+
+
+### S1 · Zenth Audit
+
+URL: https://zenthlabs.io/zenth-preview/services/audit
+
+**Know which hours are worth training on.** An independent check of your robot data against your spec. Every episode accepted or rejected, with the rule and the timestamp, in 48 hours.
+
+The problem: Data arrives from in-house teams and outside vendors, and each one checks its own work. Problems show up weeks later, in training runs and failed evaluations.
+
+What we do:
+1. You share a batch through read-only access or a secure upload link.
+2. We agree the spec: yours, or our default adjusted to your task.
+3. Every episode is reviewed against the spec, and a second reviewer re-checks a sample of each batch.
+4. You get the sheet and a 20-minute walkthrough.
+
+What you receive:
+- Acceptance sheet, one row per episode (CSV or XLSX)
+- Rule, timestamp and note for every rejection
+- Score by source: vendor, operator, site
+- Top failure causes, with examples
+- The spec version used
+
+How it is measured:
+- Acceptance rate per source
+- Error mix by code
+- Reviewer agreement on the re-checked sample
+- Turnaround time
+
+A typical first engagement: A free audit of up to 50 episodes. Then a full batch, priced per hour of data reviewed.
+
+**Do you replace our QA team?** No. We take the volume your team can't watch, and hand them the rejects with reasons.
+
+**Can you audit a vendor's data?** We audit data you own or have the right to share. Whether you show the results to the vendor is your call.
+
+**How big is the sample?** The free audit covers 50 episodes. For ongoing work we check every episode or a sample per source, agreed in advance.
+
+**What if our spec is unwritten?** We write a first version with you from your accepted examples, and you approve it before we start.
+
+
+### S2 · Zenth Label
+
+URL: https://zenthlabs.io/zenth-preview/services/label
+
+**Labels your policy can learn from.** A trained labeling team inside your tool and your schema: steps, atomic skills, boxes, failure and recovery. Paid per accepted hour.
+
+The problem: Labeling robot episodes is slow and exacting, and volume swings with every collection push. An internal team is either idle or behind.
+
+What we do:
+1. We learn your schema and tool on a calibration batch.
+2. Each labeler passes a test on your gold set before touching live data.
+3. A senior reviewer samples every batch; errors go back with reasons.
+4. Capacity moves up or down with two weeks' notice.
+
+What you receive:
+- Labeled episodes in your schema
+- A batch report: acceptance rate and error mix
+- Agreement with your gold set, per labeler
+- A log of spec questions and answers
+
+How it is measured:
+- Agreement with your gold labels
+- Acceptance rate at your QA
+- Throughput per labeler hour
+- Rework rate
+
+Example: A humanoid team has 2,000 teleoperated episodes of picking parts from bins. We split each one into reach, grasp, lift, place and release, tag the atomic skills, and mark every slip and recovery.
+
+A typical first engagement: A test batch scored by your QA. Then a two-week pilot, billed per accepted hour.
+
+**Do you use our tool?** Yes, if it allows outside users. Otherwise we deliver in your schema from ours.
+
+**Who are the labelers?** Trained engineers and technicians in Istanbul, ranked by measured accuracy, under NDA.
+
+**What happens to rejected labels?** We fix them once at no cost. Labels that still fail are not billed.
+
+
+### S3 · Zenth Collect
+
+URL: https://zenthlabs.io/zenth-preview/services/collect
+
+**A capture team in Istanbul, on your protocol.** Ship us your rigs. We recruit and train operators, run the shifts and check every session before it reaches you.
+
+The problem: Every new city or environment needs local operators, training, scheduling and quality control. Building that team yourself takes months.
+
+What we do:
+1. We recruit operators and train them on your rig and protocol.
+2. We schedule shifts in homes, workshops and workplaces you approve.
+3. Every session is checked before upload; rejected sessions are recorded again.
+4. Every week you get accepted hours, reject reasons and operator scores.
+
+What you receive:
+- Accepted sessions in your format
+- A weekly hours report
+- Reject reasons per session
+- Operator scorecards
+- An environment log
+
+How it is measured:
+- Accepted hours per week
+- Acceptance rate at your QA
+- Environment coverage against your plan
+- Consistency per operator
+
+A typical first engagement: A pilot batch with a small team on your rigs, paid per accepted hour.
+
+**Can you work with our hardware?** That is the default: head cameras, gloves, handheld grippers or teleoperation rigs you provide.
+
+**Who gives consent for recordings?** Every person and location gives written consent before recording, and privacy rules from your spec apply.
+
+**How fast can you add operators?** We agree a ramp plan in the pilot and commit to it in writing.
+
+
+### S4 · Zenth Correct (pilot program)
+
+URL: https://zenthlabs.io/zenth-preview/services/correct
+
+**Fix the step where your policy fails.** When your robot stalls in the real world, our operator takes over at the failure, completes the task and records the correction as training data.
+
+The problem: After pre-training, more general data stops helping. What helps is data on the exact moments your policy fails.
+
+What we do:
+1. We connect to your robot or test cell under your supervision.
+2. Your policy runs; our operator watches every rollout.
+3. At a failure, the operator takes over, completes the task and hands control back.
+4. Each takeover is labeled: where it failed, what the fix was, how long it took.
+
+What you receive:
+- Labeled intervention episodes
+- Intervention rate per round
+- A failure map by step
+
+How it is measured:
+- Interventions per 50 cycles, round by round
+- Time to takeover
+- Success rate after each training round, on your evaluation
+
+A typical first engagement: A scoped pilot on one task, with your team present.
+
+**Is this remote?** It can be, if your setup allows safe remote takeover. Otherwise our operator works on site.
+
+**Who is responsible for safety?** Your safety rules and your stop controls apply at all times; we agree them in writing before the first run.
+
+
+## How an episode is checked
+
+- 01 RAW: An episode arrives: video, joint states, gripper and the instruction. 14.2 seconds of a robot moving a part from a tray to a fixture.
+- 02 CHECKED: Twelve checks run against your spec. Eleven pass. The camera falls 2 frames behind the joints at 00:06.4, so the episode is held.
+- 03 LABELED: A reviewer fixes the sync, then marks the steps: reach, grasp, lift, place, release. A slipped grasp and its recovery are labeled, not hidden.
+- 04 ACCEPTED: The episode gets our seal and a row in your sheet. If it can't be fixed, it gets a reason instead.
+
+## Default spec v0.1
+
+Your spec replaces these defaults. Thresholds are starting points we adjust to your task.
+
+| Code | Error | Check | Default threshold | Applies to |
+| --- | --- | --- | --- | --- |
+| C01 | E-TASK | Task completed | Final state matches the instruction | All |
+| C02 | E-INSTR | Instruction match | The instruction describes what happens | All |
+| C03 | E-SYNC | Stream sync | Camera and joint timestamps within 33 ms | Teleop, handheld grippers |
+| C04 | E-GAP | Frame integrity | No gap longer than 100 ms; under 1% dropped frames | All |
+| C05 | E-IDLE | Idle time | No idle stretch over 2 s unless the task needs it | All |
+| C06 | E-STEP | Step boundaries | Each boundary within 5 frames of the visible event | Labeled data |
+| C07 | E-HAND | Hand visibility | Hands in frame for at least 90% of manipulation | Egocentric video |
+| C08 | E-PRIV | Privacy | No unblurred faces, screens or documents | Egocentric video |
+| C09 | E-META | Metadata | Robot, task, operator, scene and calibration present | All |
+| C10 | E-SAFE | Safety and resets | No collisions, unsafe motion or failed resets | Teleop |
+| C11 | E-REC | Failure and recovery | Every slip and recovery marked | Labeled data |
+| C12 | E-DUP | Duplicates | No near-duplicate episodes in a batch | All |
+
+One per check. Each rejection in your sheet carries one code, a timestamp and a note.
+
+### Review flow
+
+1. Intake
+2. Spec agreed and versioned
+3. First review of every episode
+4. Second reviewer re-checks a sample of each batch
+5. Disputes settled by a master reviewer
+6. Sheet and summary delivered
+
+### People
+
+- APPRENTICE: Trains on practice batches. Every item is reviewed.
+- JOURNEYMAN: Works on customer data. A sample of every batch is re-checked.
+- MASTER: Writes the spec for your project and settles every dispute.
+
+Every reviewer is measured on agreement with gold labels, and the rank decides what they may touch.
+
+### What we agree before any data moves
+
+- Read-only access to your storage where possible
+- An NDA before the first file
+- Deletion of working copies at the end of the job, confirmed in writing
+- Personal data handled under your instructions
+
+## What you receive
+
+One row per episode: accepted or rejected, the rule, the timestamp and a note your team can act on. Plus a score per source, so you can see which vendor, operator or site is costing you.
+
+Columns: EPISODE, SOURCE, LENGTH, RESULT, RULE, AT, NOTE. Sample: https://zenthlabs.io/zenth-preview/zenth-sheet-format.csv (illustrative data).
+
+## Pricing
+
+You pay for accepted work.
+- First audit: Free. Up to 50 episodes, results in 48 hours.
+- Audits after that: Per hour of data reviewed.
+- Labeling and collection: Per accepted hour or per accepted episode.
+- Rejected work: Redone once at no cost. Work that still fails is not billed.
+
+Price on request. Billed only on accepted hours.
+
+## Hours
+
+Istanbul, UTC+3. Working hours 09:00 to 18:00. Full overlap with the European working day. Calls in English, in your time zone.
+
+## Frequently asked questions
+
+**Who are you?** Zenth is a new robot data team based in Istanbul. We don't have a long client list yet. That is why the first audit is free and you pay only for accepted work. Judge us on your own data.
+
+**What is quality assurance for robot learning data?** It is the check that every demonstration a robot learns from is complete and correct: streams in sync, no dropped frames, the task actually done, steps labeled in the right place and private details removed. Zenth does this as an independent team, against your spec, and gives every rejected episode a rule and a timestamp.
+
+**What does a robot data audit include?** A review of every episode in a batch against your spec, and a sheet with one row per episode: accepted or rejected, the rule, the timestamp and a note. You also get a score per source and the top failure causes. The first audit covers up to 50 episodes and takes 48 hours.
+
+**Do you need access to our robots?** Not for audits or labeling: we work on recorded data. For collection we use your rigs. For correction runs we connect to your robot under your supervision.
+
+**Which kinds of robot data do you work with?** Teleoperation episodes, handheld gripper recordings, egocentric video from head-mounted cameras, simulation data and correction runs on real robots. The checks follow the data: stream sync for teleoperation, hand visibility and privacy for egocentric video.
+
+**Where does our data go?** Where you decide. We agree the setup before any data moves: read-only access to your storage, an NDA, and deletion of our working copies when the job ends.
+
+**What if we disagree with a rejection?** Every rejection names a rule and a timestamp, so you can check it in seconds. If you overrule us, the item counts as accepted and we update the spec.
+
+**How much does robot data labeling or collection cost?** Labeling and collection are billed per accepted hour or per accepted episode. Rejected work is redone once at no cost, and work that still fails is not billed. The price depends on the task and the spec, and we quote it after the free audit.
+
+**Which formats and tools do you work with?** Your schema and your tool come first. Tell us your format; if we can't read it, we say so before you send anything.
+
+**Where is Zenth based, and which time zones do you cover?** Istanbul, Türkiye, at UTC+3 all year. Our working day covers the whole European working day, and for teams in the US it runs while they sleep, so work on a batch sent in the evening starts the same night.
+
+**How fast can you start?** The free audit starts the day your data arrives. A paid pilot can start within 7 days of signing.
+
+
+## Glossary
+
+**Robot learning data**: Recordings that robots learn from: video, joint states, gripper state and the instruction for each attempt at a task. Most of it is human demonstrations used for imitation learning.
+
+**Demonstration**: One recording of a person doing a task, directly or through teleoperation, so that a robot can learn to repeat it.
+
+**Episode**: One complete attempt at a task, from start to finish, with all of its streams. It is the unit we accept or reject.
+
+**Teleoperation**: Controlling a robot remotely, for example with a leader arm, VR controllers or a glove, so that the robot's own sensors record the demonstration.
+
+**Handheld gripper data**: Demonstrations recorded with a hand-held gripper fitted with cameras, so no robot is needed during collection.
+
+**Egocentric video**: Video recorded from the demonstrator's point of view, usually with a head-mounted camera, showing the hands and the objects they handle.
+
+**Imitation learning (behavior cloning)**: Training a policy to reproduce the actions in demonstrations. It copies the mistakes in the data as faithfully as the good parts.
+
+**Policy**: The model that maps what a robot observes to the actions it takes.
+
+**Robot foundation model (VLA)**: A large policy trained on many tasks and robots. A vision-language-action model takes camera images and a language instruction and outputs robot actions.
+
+**Physical AI (embodied AI)**: AI that acts in the physical world through a robot body, as opposed to models that only process text or images.
+
+**Stream sync**: The alignment of timestamps between cameras, joint states and the gripper. Our default threshold is 33 ms (check C03, error E-SYNC).
+
+**Frame drop**: A missing video frame. By default we reject gaps longer than 100 ms or more than 1% dropped frames (check C04, error E-GAP).
+
+**Step boundary**: The moment one step of a task ends and the next begins, such as grasp to lift. We expect each boundary within 5 frames of the visible event (check C06, error E-STEP).
+
+**Atomic skill**: A small reusable action inside an episode, such as reach, grasp, lift, place or release.
+
+**Failure and recovery labels**: Marks for the moment a demonstration goes wrong, such as a slipped grasp, and for how it is corrected. They teach a policy to recover instead of hiding mistakes (check C11).
+
+**Intervention data (human-in-the-loop correction)**: Data recorded when a person takes over from a running policy at a failure and completes the task. Methods such as DAgger use it to fix the exact states where the policy fails.
+
+**Acceptance rate**: The share of delivered episodes or hours that pass QA against the agreed spec.
+
+**Gold set**: A set of episodes whose labels everyone agrees are correct, used to test labelers and reviewers.
+
+**Inter-annotator agreement**: How often two reviewers or labelers reach the same decision on the same item. We use it to rank reviewers.
+
+**Data spec**: The written rules a dataset must meet: the checks, their thresholds and the labels. Our default spec is public, and your spec replaces it.
+
+**LeRobot dataset format**: An open dataset format and library for robot learning, which stores episodes as tabular data alongside video.
+
+**RLDS**: Reinforcement Learning Datasets: an episode-based format for robot and agent data, built on TensorFlow Datasets.
+
+**MCAP and ROS bag**: Log file formats that record timestamped sensor and message streams from a robot.
+
+**HDF5**: A file format for large numerical arrays, often used to store robot episodes.
+
+
+## Field program: GOG Robotics
+
+GOG Robotics is Zenth's field program. It deploys and operates robots where remote work stops.
+- Plants and factories
+- Engine rooms on commercial ships
+- Hazardous and hard-to-reach sites
+GOG Robotics is a pilot program. We publish results here when there are results to publish.
+
+## Why the name
+
+Zenith is the point straight overhead, the highest a thing can reach. The nth is the next repetition, and the one after it. Robots get to their zenith the way people do: the same motion, again and again, until it is right. Every repetition teaches, the wrong ones too. Zenth checks every copy before it reaches training, so what your robots repeat is what was right.
+
+## Contact
+
+Email hello@zenthlabs.io, or use the form at https://zenthlabs.io/zenth-preview/audit. Tell us what you collect. We reply within 1 working day with an NDA and a secure upload link. The first audit is free.
+Address: Teknopark İstanbul CUBE, Istanbul, Türkiye.
+
+Honesty notes: Zenth publishes no client logos, testimonials or result numbers until they are verified and permitted. Visuals on the site are labeled as simulations or illustrations.
